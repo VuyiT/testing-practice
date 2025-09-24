@@ -25,4 +25,8 @@ test("division by zero throws a defined error", () => {
         calculator.divide(1, 0);
     }
     expect(divideByZero).toThrow("Cannot divide by zero!");
-})
+});
+
+test("multiplies 3 x 3 to equal 9", () => {
+    expect(calculator.multiply(3, 3)).toBe(9);
+});
