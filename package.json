@@ -1,0 +1,21 @@
+{
+  "name": "testing-practice",
+  "version": "1.0.0",
+  "description": "This is a project to practice Test Driven Development",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VuyiT/testing-practice.git"
+  },
+  "keywords": [],
+  "author": "Avuyile Tiki",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/VuyiT/testing-practice/issues"
+  },
+  "homepage": "https://github.com/VuyiT/testing-practice#readme"
+}
