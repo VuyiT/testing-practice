@@ -19,3 +19,10 @@ test("subtracts -5 - (-2) to equal -3", () => {
 test("divides 10 / 2 to equal 5", () => {
     expect(calculator.divide(10, 2)).toBe(5);
 });
+
+test("division by zero throws a defined error", () => {
+    function divideByZero() {
+        calculator.divide(1, 0);
+    }
+    expect(divideByZero).toThrow("Cannot divide by zero!");
+})
