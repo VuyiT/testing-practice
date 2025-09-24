@@ -30,3 +30,7 @@ test("division by zero throws a defined error", () => {
 test("multiplies 3 x 3 to equal 9", () => {
     expect(calculator.multiply(3, 3)).toBe(9);
 });
+
+test("multiplies -3 x 4 to equal -12", () => {
+    expect(calculator.multiply(-3, 4)).toBe(-12);
+});
