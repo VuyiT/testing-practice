@@ -4,7 +4,8 @@
   "description": "This is a project to practice Test Driven Development",
   "main": "index.js",
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "watch": "jest --watch *.js"
   },
   "repository": {
     "type": "git",
