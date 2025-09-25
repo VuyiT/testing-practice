@@ -7,6 +7,11 @@ function analyzeArray(arr) {
         min: function() {
             const sortedArr = arr.sort(function(a, b) {return a - b; });
             return sortedArr[0];
+        },
+
+        max: function() {
+            const sortedArr = arr.sort(function(a, b) {return a - b; });
+            return sortedArr.at(-1);
         }
     }
 }
