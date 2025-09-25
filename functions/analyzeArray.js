@@ -12,6 +12,10 @@ function analyzeArray(arr) {
         max: function() {
             const sortedArr = arr.sort(function(a, b) {return a - b; });
             return sortedArr.at(-1);
+        },
+
+        length: function() {
+            return arr.length;
         }
     }
 }
